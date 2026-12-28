@@ -24,3 +24,7 @@
 ## Palette demo
 
 Blu scuro `#0d4f7b`, blu `#1478b8`, oro `#ddb34b`, avorio `#f7f5ef`; numero identificativo delle tappe in viola Travel Podcasting `#7d4fe0`. Non è una palette ufficiale del Comune.
+
+## Font icone
+
+`assets/fonts/icone-sito.woff2` è Material Symbols Rounded (Google, licenza Apache 2.0) ridotto alle sole icone usate dal sito. Se si aggiunge un'icona nuova va rigenerato, altrimenti al suo posto compare il nome in lettere.
