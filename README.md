@@ -4,7 +4,7 @@ Versione di prova del sito di Calci con la mascotte 3D al centro (Padre Bruno). 
 
 Differenze dal sito ufficiale:
 
-- `mascotte-3d.js` disegna Padre Bruno in 3D nella home, sulla mappa e nel player, seguendo gli stati già scritti da `app.js`. Con il mouse testa e occhi seguono il cursore.
+- `mascotte-3d.js` disegna Padre Bruno in 3D nella home, sulla mappa e nel player, seguendo gli stati già scritti da `app.js`. Con il mouse testa e occhi seguono il cursore. Clic e tocco sulla mascotte non fanno nulla (tolto il salto il 28/12/2026).
 - La mascotte è più grande nella prima schermata (`mascotte-3d.css`).
 - Pagine non indicizzate, nessun rinvio a travelpodcasting.it, nessuna raccolta email. La pubblicazione (`deploy-pages.yml`) parte solo a mano.
 
