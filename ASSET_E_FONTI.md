@@ -28,3 +28,7 @@ Blu scuro `#0d4f7b`, blu `#1478b8`, oro `#ddb34b`, avorio `#f7f5ef`; numero iden
 ## Font icone
 
 `assets/fonts/icone-sito.woff2` è Material Symbols Rounded (Google, licenza Apache 2.0) ridotto alle sole icone usate dal sito. Se si aggiunge un'icona nuova va rigenerato, altrimenti al suo posto compare il nome in lettere.
+
+## Prova LIS
+
+Forme delle mani e movimenti ricostruiti a mano, guardando: l'alfabeto LIS registrato in `ZurichNLP/spoken-to-signed-translation` (repository MIT; l'origine delle registrazioni è da chiarire) e le voci LIS del dizionario Spread the Sign. Nel sito non ci sono né video né registrazioni di quelle fonti. Prima di un uso ufficiale servono la verifica di persone sorde e un chiarimento sulle fonti.

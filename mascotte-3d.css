@@ -2,9 +2,16 @@
 /* Non reagisce al clic: niente manina. */
 .mascot-motion-shell, .map-explore-mascot-image, .mascot-motion-shell img { cursor: default; }
 .mascot-breathing-shell { position: relative; }
-.mascotte-3d-tela { position: absolute; max-width: none; pointer-events: none; opacity: 0; }
+.mascotte-3d-tela { position: absolute; max-width: none; pointer-events: none; opacity: 0; transition: opacity 0.3s ease; }
 .mascotte-3d .mascotte-3d-tela { opacity: 1; }
-.mascotte-3d .mascot-breathing-shell > img { opacity: 0; transition: none; }
+/* La tela compare sopra l'immagine, che si spegne solo dopo: lo scambio non si vede. */
+.mascotte-3d .mascot-breathing-shell > img { opacity: 0; transition: opacity 0s 0.3s; }
+/* All'arrivo: niente immagine ferma, a meno che il 3D non tardi. Vedi mascotte-3d-avvio.js. */
+.arrivo-3d .mascot-breathing-shell > img { opacity: 0; transition: none; }
+.arrivo-fermo:not(.mascotte-3d) .mascot-breathing-shell > img { animation: mascotte-comparsa 0.5s ease-out; }
+@keyframes mascotte-comparsa { from { opacity: 0; transform: translateY(10px); } }
+/* L'ombra a terra è già nell'immagine, come nel 3D: niente alone attorno. */
+.mascot-breathing-shell > img { filter: none !important; }
 /* Il modello respira e saluta da solo: niente doppio movimento. */
 .mascotte-3d .mascot-motion-shell,
 .mascotte-3d .mascot-breathing-shell { animation: none !important; }
@@ -108,3 +115,38 @@
       transparent);
   }
 }
+
+/* Prova LIS (solo Calci): pulsante accanto alla misura del testo e finestra con la mascotte a mezzo busto. */
+.lis-bottone {
+  flex: none; min-width: 44px; height: 44px; padding: 0 12px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--tp-color-primary, #0d4f7b); background: var(--tp-color-surface-container-low, #fff); color: var(--tp-color-primary, #0d4f7b);
+  font: 800 0.92rem/1 var(--tp-font-ui, system-ui, sans-serif); letter-spacing: 0.02em;
+}
+.lis-bottone:hover { background: var(--tp-color-primary, #0d4f7b); color: #fff; }
+.lis-bottone:disabled { opacity: 0.55; }
+html:not([lang="it"]) .lis-bottone { display: none; }
+.lis-bottone:focus-visible, .lis-prova button:focus-visible { outline: 3px solid #e8c36d; outline-offset: 3px; }
+.lis-prova {
+  width: min(660px, calc(100vw - 20px)); max-width: none; max-height: calc(100dvh - 20px); margin: auto; padding: 18px 22px 20px; overflow: auto;
+  border: 0; border-radius: 26px; background: #fff8ef; color: var(--tp-color-primary, #0d4f7b); box-shadow: 0 30px 80px rgba(6, 32, 50, 0.35);
+}
+.lis-prova::backdrop { background: rgba(8, 36, 56, 0.55); }
+.lis-testa { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lis-prova h2 { margin: 0; font-size: clamp(1.3rem, 4.6vw, 1.7rem); line-height: 1.2; }
+.lis-prova button { min-height: 44px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; }
+.lis-chiudi { flex: none; width: 44px; border: 0; background: transparent; color: inherit; font-size: 1.7rem !important; line-height: 1; }
+.lis-palco { position: relative; height: clamp(230px, min(calc(100dvh - 330px), 84vw), 460px); margin-top: 8px; border-radius: 20px; overflow: hidden; background: linear-gradient(#f3eadb, #e9dcc6); }
+.lis-palco canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lis-segno { position: absolute; inset: auto 0 12px; margin: 0; text-align: center; font-size: 1.15rem; letter-spacing: 0.06em; pointer-events: none; }
+.lis-segno:empty { display: none; }
+.lis-segno b, .lis-segno i { display: inline-block; font-style: normal; padding: 4px 7px; }
+.lis-segno i { font-weight: 600; background: rgba(255, 248, 239, 0.86); }
+.lis-segno b { background: var(--tp-color-primary, #0d4f7b); color: #fff; border-radius: 9px; }
+.lis-frase { margin: 14px 0 0; font-size: 1.08rem; line-height: 1.5; text-align: center; text-wrap: balance; }
+.lis-frase span { border-bottom: 3px solid transparent; }
+.lis-frase .ora { border-color: #e8c36d; font-weight: 700; }
+.lis-comandi { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+.lis-comandi button { padding: 0 20px; border: 1.5px solid currentColor; background: transparent; color: inherit; }
+.lis-rivedi, .lis-lento[aria-pressed="true"] { background: var(--tp-color-primary, #0d4f7b) !important; color: #fff !important; border-color: transparent !important; }
+.lis-nota { margin: 14px 0 0; font-size: 0.86rem; line-height: 1.4; text-align: center; opacity: 0.85; }
+@media (max-width: 480px) { .lis-bottone { padding: 0 9px; } .lis-prova { padding: 14px 14px 16px; } }
