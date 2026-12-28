@@ -5,7 +5,7 @@
    - altri gesti: classi già usate dal sito (is-speaking, is-greeting, ...)
    Se WebGL manca, il movimento è ridotto o la connessione è a risparmio dati, restano le immagini. */
 const BASE = "assets/mascotte-3d/";
-const VERSIONE = "20261228-racconto";
+const VERSIONE = "20261228-velo";
 /* Ordine dei canali nei file voce: lo stesso di voce_web.py. */
 const CANALI = ["A", "E", "I", "O", "U", "P", "F", "L", "S", "C", "su", "apri", "parla", "energia"];
 /* Forme Rhubarb (lingue senza suoni allineati) tradotte nelle forme della bocca 3D. */
@@ -49,7 +49,7 @@ const OMBRE = { corpo: 0.95, bordo: 5, contatto: 0.5, terra: 0.34 };
 const LARGO = 1.6;
 const ALTO = 1.24;
 /* A mezzo busto (lettore con la foto): quanta altezza del modello si vede e da dove parte, in quote del quadrato. */
-const BUSTO = { visto: 0.66, taglio: 0.385, largo: 1.85 };
+const BUSTO = { visto: 0.77, taglio: 0.275, largo: 1.85 };
 const telefono = window.matchMedia("(max-width: 1023px)");
 
 const url = (nome) => `${BASE}${nome}?v=${VERSIONE}`;
