@@ -31,4 +31,4 @@ Blu scuro `#0d4f7b`, blu `#1478b8`, oro `#ddb34b`, avorio `#f7f5ef`; numero iden
 
 ## Prova LIS
 
-Forme delle mani e movimenti ricostruiti a mano, guardando: l'alfabeto LIS registrato in `ZurichNLP/spoken-to-signed-translation` (repository MIT; l'origine delle registrazioni è da chiarire) e le voci LIS del dizionario Spread the Sign. Nel sito non ci sono né video né registrazioni di quelle fonti. Prima di un uso ufficiale servono la verifica di persone sorde e un chiarimento sulle fonti.
+Forme delle mani e movimenti sono ricostruiti a mano. Consultati solo come riferimento: l'alfabeto LIS registrato in `ZurichNLP/spoken-to-signed-translation` (repository MIT; l'origine delle registrazioni è da chiarire) e le voci LIS dei dizionari online SignSuisse (Federazione svizzera dei sordi, variante della Svizzera italiana) e Spread the Sign. Nel sito non ci sono né video, né immagini, né registrazioni di quelle fonti. L'ordine dei segni è una sintesi del racconto, non una traduzione professionale. Prima di un uso ufficiale servono la revisione di persone sorde o di un interprete LIS e un chiarimento sulle fonti.
