@@ -1,5 +1,7 @@
 # Calci 3D
 
+> **Dal 29/12/2026 questo sito di prova rimanda a https://travelpodcasting.it/calci/**: la versione 3D è quella ufficiale, nella repo `calci-travel-podcasting`. Le modifiche si fanno lì.
+
 Versione di prova del sito di Calci con la mascotte 3D al centro (Padre Bruno). Nata il 28/12/2026 come copia del sito ufficiale (`calci-travel-podcasting`, ramo `main` del 26/12/2026) e **separata**: qui si prova, là non cambia niente.
 
 Differenze dal sito ufficiale:
